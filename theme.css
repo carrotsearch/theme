@@ -1,5 +1,5 @@
-@import "~typeface-lato";
-@import "~typeface-raleway";
+@import "typeface-lato/index.css";
+@import "typeface-raleway/index.css";
 
 :root {
   --leading: 1rem;
