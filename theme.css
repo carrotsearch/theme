@@ -216,6 +216,16 @@ select {
   font-family: Lato, sans-serif;
 }
 
+/*
+ * Blueprint sets its own font on the elements it renders outside of the
+ * application's root element (popovers, menus, dialogs).
+ */
+:root {
+  --bp-typography-family-default: Lato, sans-serif;
+  --bp-typography-family-mono: source-code-pro, Menlo, Monaco, Consolas,
+    "Courier New", monospace;
+}
+
 h1,
 h2,
 h3,
